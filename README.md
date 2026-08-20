@@ -1,11 +1,11 @@
 # Trulia Clone — White-Label Real Estate Marketplace Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxestate.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/trulia-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/trulia-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/trulia-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/trulia-clone/#features)
 
-**MXEstate** is a production-ready, white-label Trulia clone: a complete real estate marketplace with buyer, agent, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**MXDemo** is a production-ready, white-label Trulia clone: a complete real estate marketplace with buyer, agent, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > 🏘️ **See it running before you talk to anyone.** Live buyer app, agent dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/trulia-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Buyer App | [mas.mimeld.com](https://mas.mimeld.com) | Search listings, save, schedule tours, mortgage |
-| 🌐 Web Search | [mxestate.mimeld.com](https://mxestate.mimeld.com) | Map search, filters, listings, schools, commute |
+| 🌐 Web Search | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Map search, filters, listings, schools, commute |
 | 🏡 Agent Dashboard | [Solution page → Demo](https://miracuves.com/trulia-clone#demo) | Listings, leads, CRM, calendar, analytics |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/trulia-clone#demo) | Agents, listings, lead routing, analytics |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/trulia-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/trulia-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom real estate platforms run $80k–$350k and 5–10 months. A proven white-
 ## 📚 Resources
 
 - 📖 [Trulia Clone — Full Solution Page](https://miracuves.com/trulia-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Real Estate App Cost in 2026?](https://miracuves.com/trulia-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Trulia Clone Script in 2026](https://miracuves.com/trulia-clone/blog/) features, pricing & launch guide
-- 🧠 [Map-First Search: Why Polygon-Draw Wins for Property](https://miracuves.com/trulia-clone/blog/) lessons from Zillow & Redfin
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/trulia-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Real Estate App Cost in 2026?](https://miracuves.com/trulia-clone#features) pricing breakdown & what's included
+- 📝 [Best Trulia Clone Script in 2026](https://miracuves.com/trulia-clone#features) features, pricing & launch guide
+- 🧠 [Map-First Search: Why Polygon-Draw Wins for Property](https://miracuves.com/trulia-clone#features) lessons from Zillow & Redfin
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/trulia-clone#faq) every claim we make, verified
+- 💻 [Trulia Clone — Technical Stack](https://miracuves.com/trulia-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Trulia Clone — How It Works / User Flow](https://miracuves.com/trulia-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom real estate platforms run $80k–$350k and 5–10 months. A proven white-
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/trulia-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/trulia-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: trulia clone, trulia clone script, real estate, property marketplace, white label Zillow, agent CRM, Flutter real estate app, Node.js property*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Trulia Clone
-{MX_NAME}         MXEstate
+{MX_NAME}         MXDemo
 {CATEGORY}        Real Estate Marketplace Platform
-{DEMO_WEB}        mxestate.mimeld.com
+{DEMO_WEB}        mxdemo.mimeld.com
 {PRICE}           $2,899
 {SLUG}            trulia-clone
 {SOLUTION_URL}    https://miracuves.com/trulia-clone/
